@@ -47,7 +47,6 @@ test-output/
 
 # IDE and editor files
 .vs/
-.vscode/
 *.swp
 *.swo
 *~
@@ -84,3 +83,5 @@ api-keys.txt
 # Performance logs
 perfmon/
 performance-logs/
+config.bat
+node_modules
